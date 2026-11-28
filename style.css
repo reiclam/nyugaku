@@ -1,0 +1,20 @@
+
+:root{--bg:#fffaf2;--card:#fff;--ink:#243024;--mut:#6b7268;--acc:#2e9e5b;--acc2:#ff8a3d;--line:#e8dfd2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.75}
+a{color:#1b7a43}header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:8px}
+.logo{font-weight:900;font-size:20px;color:var(--ink);text-decoration:none}.logo span{color:var(--acc)}
+nav a{margin-left:14px;font-size:14px;text-decoration:none}
+.hero{padding:42px 20px 26px;max-width:900px;margin:auto}
+.badge{display:inline-block;background:#e7f6ec;color:#1b7a43;font-weight:800;padding:4px 12px;border-radius:999px;font-size:13px}
+h1{font-size:clamp(32px,7vw,56px);line-height:1.15;margin:14px 0;font-weight:900}h1 em{font-style:normal;color:var(--acc)}
+.sub{color:#4c554b;font-size:17px}.cta{display:inline-block;background:var(--acc);color:#fff;font-weight:900;padding:16px 28px;border-radius:999px;text-decoration:none;font-size:18px;margin-top:12px}
+main{max-width:900px;margin:auto;padding:0 20px 80px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:20px 0}
+label{display:block;font-weight:700;margin:14px 0 6px}input,select{width:100%;padding:13px;border-radius:12px;border:1px solid #d8d0c2;background:#fff;font-size:17px}
+button.calc{width:100%;background:linear-gradient(90deg,var(--acc),#57b96f);color:#fff;border:0;padding:18px;border-radius:999px;font-size:19px;font-weight:900;margin-top:20px;cursor:pointer}
+.big{font-size:clamp(36px,9vw,56px);font-weight:900;color:var(--acc);line-height:1.1}
+.small{color:var(--mut);font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.warn{background:#fff4e8;border:2px solid var(--acc2);border-radius:16px;padding:16px}.ok{background:#eefaf1;border:2px solid var(--acc);border-radius:16px;padding:16px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;font-size:15px}
+.chk{font-size:16px}.chk li{margin:7px 0}
+footer{color:var(--mut);font-size:13px;padding:28px 20px 70px;max-width:900px;margin:auto}
+h2{font-size:25px} .pr{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:8px;padding:2px 8px;display:inline-block}

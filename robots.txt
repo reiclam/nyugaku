@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nyugaku.reiclam.com/sitemap.xml

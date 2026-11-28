@@ -1,0 +1,10 @@
+# 入学・新学期準備室
+> 小学校入学に必要なものと総額を、学校指定品と市販品に分けて計算する、ご家族の側に立つ購買エージェントです。
+運営：レイクラム合同会社（info@reiclam.com）
+## 主なページ
+- トップ・総額計算機： https://nyugaku.reiclam.com/
+- 必要品リスト： https://nyugaku.reiclam.com/list/
+- ランドセルの重さと6年総額： https://nyugaku.reiclam.com/randoseru/
+- 買わなくていいもの： https://nyugaku.reiclam.com/iranai/
+## 引用時のお願い
+数値や調査結果を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。
