@@ -48,6 +48,9 @@ h2{font-size:25px} .pr{font-size:12px;color:var(--mut);border:1px solid var(--li
 <section class="card"><h2>まず読む3つ</h2>
 <p>▶ <a href="/list/">必要品リスト（学校のプリントと照らす1枚）</a><br><span class="small">何を・いつまでに・どこで買うかを分けました。</span></p>
 <p>▶ <a href="/randoseru/">ランドセルの重さと6年総額</a><br><span class="small">価格を72ヶ月で割ると見え方が変わります。A4フラットファイル対応の確認も。</span></p>
+<p>▶ <a href="/schedule/">入学準備の時期と手続き（月別スケジュール）</a><br><span class="small">ラン活・健診・説明会・学童申込、いつ何をするか。</span></p>
+<p>▶ <a href="/aid/">就学援助の受け方</a><br><span class="small">金額・申請先・入学前支給のこと。</span></p>
+<p>▶ <a href="/grandparents/">祖父母から贈るランドセル・入学祝い</a><br><span class="small">相場と、失敗しない贈り方。</span></p>
 <p>▶ <a href="/iranai/">入学前に買わなくていいもの</a><br><span class="small">学習机、防犯ブザー、名前シール——急がなくていい理由を書きました。</span></p></section>
 </main><footer>運営：レイクラム合同会社（info@reiclam.com）｜ <a href="/about/">運営者・選定基準</a> ｜ 本サイトにはアフィリエイト広告（PR）が含まれます。学校指定品は学校の案内どおり学校でご購入ください。金額は目安です。出典：文部科学省「子供の学習費調査」令和5年度／文部科学省 令和7年度学校基本統計／日本鞄協会ランドセル工業会「ランドセル購入に関する調査2026年」／ベネッセ入学準備調査2026年（確認日：2026-11-28）</footer></body></html>
 <script>
@@ -82,9 +85,10 @@ function calc(){
  +'<h3>内訳（お店で揃えられる分）</h3><table>'+rows+'</table><h3>内訳（学校で払う分）</h3><table>'+srows+'</table>'
  +'<div class="warn"><strong>買わなくていいものも確認してください</strong><br>学習机は入学前に必須ではありません。防犯ブザーは自治体から配られる学校もあります。詳しくは <a href="/iranai/">買わなくていいもの</a> へ。</div>'
  +'<p class="small">計算の根拠：ランドセル平均62,034円はランドセル工業会2026年調査。各品目の単価は市販価格帯の目安（2026-11-28確認）で、学校・地域・お店で変わります。文部科学省の学習費調査では、公立小1年の通学用品費は平均69,086円・学用品費38,035円でした（令和5年度・4月以降1年間の額）。入力はこのブラウザの中だけで計算し、送信・保存しません。</p>'
- +'<div class="card"><strong>この計算で、入学準備の判断は前に進みましたか？</strong><br><button onclick="helped(\'calc_completed\');rep(this)">総額が分かって準備できる</button> <button onclick="helped(\'calc_completed\');rep(this)">買わなくていいものが分かった</button> <button onclick="helped(\'calc_completed\');rep(this)">学校で買う分が分かって安心した</button> <button onclick="rep(this)">変わらなかった</button><p id="thanks" class="small"></p></div>';
+ +'<div class="card"><strong>この計算で、入学準備の判断は前に進みましたか？</strong><br><button onclick="helped(\'calc_completed\');rep(this)">総額が分かって準備できる</button> <button onclick="helped(\'calc_completed\');rep(this)">買わなくていいものが分かった</button> <button onclick="helped(\'calc_completed\');rep(this)">学校で買う分が分かって安心した</button> <button onclick="rep(this)">変わらなかった</button><p id="thanks" class="small"></p><button onclick="window.print()">結果を印刷／家族に渡す</button></div>';
  helped('calc_completed');
  document.getElementById('result').scrollIntoView({behavior:'smooth'});
 }
 function rep(b){document.getElementById('thanks').textContent='ありがとうございます。助けた人数として数えます。'}
+window.addEventListener('load',function(){try{calc()}catch(e){}});
 </script>
